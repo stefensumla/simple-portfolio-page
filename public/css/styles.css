@@ -11,6 +11,10 @@
   --font-size-mobile: 12px;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 * {
     box-sizing: border-box;
     font-family: "Inter", sans-serif;
